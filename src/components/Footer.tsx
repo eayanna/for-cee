@@ -8,7 +8,7 @@ const Footer = () => {
           <Heart className="w-6 h-6 text-primary fill-primary animate-heartbeat" />
         </div>
         <p className="font-display text-xl text-foreground mb-2">
-          Made with endless love, just for you
+          Made with endless love, just for you, Francesca Antolin
         </p>
         <p className="font-body text-muted-foreground">
           You are my today and all of my tomorrows ✨

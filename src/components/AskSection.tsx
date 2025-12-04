@@ -11,15 +11,15 @@ const AskSection = () => {
 
   const noMessages = [
     "No",
-    "Are you sure?",
+    "Are you sure, mahal?",
     "Really sure?",
     "Think again!",
-    "Pretty please?",
+    "Baby please?",
     "With a cherry on top?",
     "I'll be sad 🥺",
     "You're breaking my heart 💔",
     "I'll cry...",
-    "Okay fine... just kidding, try again!",
+    "Okay fine... just kidding, try again my baby cheska!",
   ];
 
   const handleNoHover = () => {
@@ -86,10 +86,10 @@ const AskSection = () => {
             <Heart className="w-24 h-24 text-primary fill-primary animate-heartbeat" />
           </div>
           <h1 className="font-display text-5xl md:text-7xl font-bold text-foreground mb-6">
-            Yay! 🎉
+            Yay Thankyou Ganda! 🎉
           </h1>
           <p className="font-body text-2xl md:text-3xl text-primary mb-4">
-            You just made me the happiest person alive!
+            You just made me the happiest person alive, Iloveyousomuch!
           </p>
           <p className="font-body text-xl text-muted-foreground">
             I promise to always make you smile, hold your hand, and love you endlessly. 
@@ -116,13 +116,13 @@ const AskSection = () => {
           <Heart className="w-16 h-16 text-primary fill-primary/30 animate-heartbeat" />
         </div>
         <h1 className="font-display text-4xl md:text-6xl font-bold text-foreground mb-6 leading-tight animate-fade-in-up">
-          Hey Beautiful... 
+          Hi Ganda... 
         </h1>
         <p className="font-body text-xl md:text-2xl text-muted-foreground mb-4 animate-fade-in-up animation-delay-200">
           I have something very important to ask you...
         </p>
         <h2 className="font-display text-3xl md:text-5xl font-bold text-gradient mb-12 animate-fade-in-up animation-delay-300">
-          Will you be my girlfriend? 💕
+          Can I be your girlfriend? 💕
         </h2>
 
         <div 
@@ -134,7 +134,7 @@ const AskSection = () => {
             style={{ transform: `scale(${yesSize})` }}
             className="px-12 py-4 rounded-full bg-primary text-primary-foreground font-display text-xl shadow-soft hover:shadow-glow transition-all duration-300 hover:scale-110 z-10"
           >
-            Yes! 💖
+            Yes na Yes for you! 💖
           </button>
 
           <button
@@ -152,9 +152,9 @@ const AskSection = () => {
 
         {noAttempts > 0 && (
           <p className="mt-8 font-body text-muted-foreground animate-fade-in">
-            {noAttempts < 3 && "The 'No' button seems a bit shy... 😏"}
-            {noAttempts >= 3 && noAttempts < 6 && "Look at that Yes button growing! 👀"}
-            {noAttempts >= 6 && "Just click Yes already, you know you want to! 😘"}
+            {noAttempts < 3 && "Hala shy yung 'No' button... 😏"}
+            {noAttempts >= 3 && noAttempts < 6 && "{Parang ang sarap pindutin ng Yes! 👀"}
+            {noAttempts >= 6 && "Just click Yes already😘 pls pls pls"}
           </p>
         )}
       </div>
