@@ -1,18 +1,16 @@
 import FloatingHearts from "@/components/FloatingHearts";
-import HeroSection from "@/components/HeroSection";
-import ReasonsSection from "@/components/ReasonsSection";
-import MemoriesSection from "@/components/MemoriesSection";
-import LoveLetterSection from "@/components/LoveLetterSection";
+import AskSection from "@/components/AskSection";
+import ReasonsWhySection from "@/components/ReasonsWhySection";
+import PromisesSection from "@/components/PromisesSection";
 import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
     <main className="relative overflow-hidden">
       <FloatingHearts />
-      <HeroSection />
-      <ReasonsSection />
-      <MemoriesSection />
-      <LoveLetterSection />
+      <AskSection />
+      <ReasonsWhySection />
+      <PromisesSection />
       <Footer />
     </main>
   );
